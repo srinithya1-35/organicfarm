@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PureHarvest | Contact</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+
+<body data-page="contact">
+  <header>
+    <div class="nav">
+      <div class="nav-left">
+        <button class="category-toggle" aria-expanded="false">Categories ▾</button>
+      </div>
+      <a class="brand" href="index.html">PureHarvest</a>
+      <div class="nav-right">
+        <a class="nav-link" href="cart.html">Cart <span class="cart-count">0</span></a>
+        <a class="nav-link" href="order.html">Order</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="category-panel">
+      <a href="vegetables.html">Vegetables</a>
+      <a href="fruits.html">Fruits</a>
+      <a href="grains-pulses.html">Grains & Pulses</a>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="section-title">Contact PureHarvest</h1>
+    <p>Send us a message or ring our farm concierge to plan your next organic basket.</p>
+
+    <div class="contact-grid">
+      <section class="contact-card">
+        <h2>Send a Message</h2>
+        <form id="contact-form">
+          <label>
+            Full Name
+            <input type="text" name="contactName" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="contactEmail" required>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+        </form>
+        <div class="form-status" id="contact-status"></div>
+      </section>
+
+      <section class="contact-card">
+        <h2>Call or Visit</h2>
+        <p>Our produce specialists are available from 6 AM – 9 PM IST.</p>
+        <p>
+          <a class="call-link" href="tel:+919876543210">📞 +91 98765 43210</a>
+        </p>
+        <p>Email: hello@pureharvest.farm</p>
+        <p>Farm Collective, Organic Valley Road, Coimbatore</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>PureHarvest © 2025 · Community-supported organic collective</p>
+  </footer>
+
+  <div class="modal" id="details-modal">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script defer src="assets/main.js"></script>
+</body>
+
+</html>
+

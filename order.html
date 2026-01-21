@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PureHarvest | Order Details</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+
+<body data-page="order">
+  <header>
+    <div class="nav">
+      <div class="nav-left">
+        <button class="category-toggle" aria-expanded="false">Categories ▾</button>
+      </div>
+      <a class="brand" href="index.html">PureHarvest</a>
+      <div class="nav-right">
+        <a class="nav-link" href="cart.html">Cart <span class="cart-count">0</span></a>
+        <a class="nav-link" href="order.html">Order</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="category-panel">
+      <a href="vegetables.html">Vegetables</a>
+      <a href="fruits.html">Fruits</a>
+      <a href="grains-pulses.html">Grains & Pulses</a>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="section-title">Order Details</h1>
+    <p>Share your delivery instructions and confirm where we should drop your farm-fresh crate.</p>
+
+    <div class="cart-wrapper">
+      <section class="cart-card">
+        <h2>Quick Cart Snapshot</h2>
+        <div class="cart-items"></div>
+        <p><strong>Total:</strong> <span data-cart-total>₹0.00</span></p>
+      </section>
+
+      <section class="cart-card">
+        <h2>Delivery Details</h2>
+        <p class="order-tip" data-order-alert>Add items to cart and choose a payment type to place the order.</p>
+        <form id="order-form">
+          <label>
+            Full Name
+            <input type="text" name="customerName" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required>
+          </label>
+          <label>
+            Address
+            <textarea name="address" rows="3" required></textarea>
+          </label>
+          <label>
+            Delivery Window
+            <select name="deliveryWindow" required>
+              <option value="Morning (7-9 AM)">Morning (7-9 AM)</option>
+              <option value="Midday (11 AM - 1 PM)">Midday (11 AM - 1 PM)</option>
+              <option value="Evening (5-7 PM)">Evening (5-7 PM)</option>
+            </select>
+          </label>
+          <label>
+            Payment Type
+            <select name="paymentType" id="payment-type" required>
+              <option value="">Choose payment type</option>
+              <option value="online">Online / UPI</option>
+              <option value="cod">Cash on Delivery</option>
+            </select>
+          </label>
+          <div class="payment-qr" data-payment-qr>
+            <p>Scan this QR with your favourite UPI app and confirm once paid.</p>
+            <img src="assets/media/upi-qr.svg" alt="UPI QR code">
+          </div>
+          <button class="btn btn-primary" type="submit">Place Order</button>
+        </form>
+        <div class="order-confirmation"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>PureHarvest © 2025 · Orders delivered in eco-friendly insulated crates</p>
+  </footer>
+
+  <div class="modal" id="details-modal">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script defer src="assets/main.js"></script>
+</body>
+
+</html>
+
